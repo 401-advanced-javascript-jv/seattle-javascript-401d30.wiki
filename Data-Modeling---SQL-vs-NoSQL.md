@@ -1,0 +1,5 @@
+Both the type of data and the way that it is intended to be used affects the way it should be stored.
+
+When working in an application where information is going to be cross-referenced and manipulated in many different ways, often something like a SQL database is best. This is because an SQL database allows a user to create complex queries which very accurately describe the shape of the data they would like to work with. Data is stored carefully-defined tables, controlled entirely at the time of creation. Any modification to the shape of the stored data must be done at the database side of things.
+
+NoSQL databases, however, store their data as individual records (documents). NoSQL databases don't care what those documents look like. The shape of that data is controlled by the application which accesses the database. NoSQL could work in SQL-like ways, but only at the application level. A badly-working application could easily create records in a database which are entirely unlike the rest. Data can be modified and altered more easily here than with a SQL database.
