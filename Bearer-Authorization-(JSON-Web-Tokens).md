@@ -1,0 +1,5 @@
+A common method of authorization proof is using a JSON Web Token (JWT) to send proof of authorization along with every web request. It's the way that an app proves to other servers that the user of the app is who they say they are.
+
+A JWT can be signed, encrypted, or both. A _signed_ web token is one that has a signature which is based on the contents of the token. An *encrypted* token is one which has its contents entirely hidden with a cryptographic algorithm.
+
+Signatures are verified on the receiving side by using an algorithm that's known. A signed token is re-checked with the algorithm and the computed signature is compared to the one contained in the token. There is shared information - a secret - between the two parties. The security of this system depends heavily on how private that secret is kept. If the secret becomes known, an attacker can modify a token during transit, re-sign it using the known secret, and sent it to the final destination.
