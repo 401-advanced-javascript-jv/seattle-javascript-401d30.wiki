@@ -1,0 +1,1 @@
+We will use a highly functional testing suite called Enzyme to perform React testing.
