@@ -1,4 +1,4 @@
-React is a JavaScript library/framework which uses a component-oriented method of organizing a website.
+React is a JavaScript library which uses a component-oriented method of organizing a website.
 
 React works with elements, which are very similar to HTML elements, but with some additional features unique to React.
 
