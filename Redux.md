@@ -1,0 +1,1 @@
+Redux is a state manager for JavaScript. That means it manages your state in a particular way so that you can have a consistent means of working with it at all points in your application.
